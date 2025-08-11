@@ -1,0 +1,39 @@
+{
+  "unit_1": {
+    "apple": "תפוח",
+    "banana": "בננה",
+    "grape": "ענב",
+    "orange": "תפוז",
+    "pear": "אגס"
+  },
+  "unit_2": {
+    "book": "ספר",
+    "pen": "עט",
+    "pencil": "עיפרון",
+    "school": "בית ספר",
+    "teacher": "מורה"
+  },
+  "unit_3": {
+    "sun": "שמש",
+    "moon": "ירח",
+    "star": "כוכב",
+    "cloud": "ענן",
+    "rain": "גשם"
+  },
+  "_repeat_data": {
+    "unit_2": {
+      "pen": 7,
+      "school": 7,
+      "book": 7,
+      "pencil": 7,
+      "teacher": 7
+    },
+    "unit_1": {
+      "grape": 7,
+      "orange": 7,
+      "apple": 7,
+      "pear": 7,
+      "banana": 7
+    }
+  }
+}
